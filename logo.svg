@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="Attendix logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <!-- QR finder patterns -->
+  <rect x="12" y="12" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="3"/>
+  <rect x="17" y="17" width="6" height="6" rx="1" fill="#fff"/>
+  <rect x="36" y="12" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="3"/>
+  <rect x="41" y="17" width="6" height="6" rx="1" fill="#fff"/>
+  <rect x="12" y="36" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="3"/>
+  <rect x="17" y="41" width="6" height="6" rx="1" fill="#fff"/>
+  <!-- Check mark = attendance recorded -->
+  <circle cx="44" cy="44" r="10" fill="#fff"/>
+  <path d="M39 44.5 l3.8 3.8 l7.4 -8.4" fill="none" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
